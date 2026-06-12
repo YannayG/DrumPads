@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drum Pads - Creador de ritmos de batería</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+                <h1>Drum Pads</h1>
+                <p class="tagline">Creador de ritmos de batería</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#" class="active">Inicio</a></li>
+                    <li><a href="#">Tutorial</a></li>
+                    <li><a href="#">Biblioteca</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="app-description">
+            <h2>Crea tu ritmo de batería</h2>
+            <p>Haz clic en los pads para crear un patrón rítmico. Presiona Reproducir para escuchar tu beat en un compás 4/4.</p>
+        </div>
+
+        <div class="controls">
+            <button id="play-button" class="play-button">Reproducir</button>
+            <button id="stop-button" class="stop-button">Detener</button>
+            <button id="clear-button" class="clear-button">Limpiar</button>
+            <div class="tempo-control">
+                <label for="tempo">Tempo:</label>
+                <input type="range" id="tempo" min="60" max="180" value="120">
+                <span id="tempo-value">120 BPM</span>
+            </div>
+        </div>
+
+        <div class="sound-selector">
+            <div class="sound-category active" data-category="drums">Batería</div>
+        </div>
+
+        <div class="visualizer-container">
+            <div id="visualizer" class="visualizer">
+                <!-- Barras de visualización serán generadas por JavaScript -->
+            </div>
+        </div>
+
+        <div id="pad-grid" class="pad-grid drums">
+            <!-- Pads de batería -->
+            <div class="pad pad-1" data-index="0" data-active="false">Kick</div>
+            <div class="pad pad-2" data-index="1" data-active="false">Snare</div>
+            <div class="pad pad-3" data-index="2" data-active="false">Hi-Hat</div>
+            <div class="pad pad-4" data-index="3" data-active="false">Clap</div>
+            <div class="pad pad-5" data-index="4" data-active="false">Tom</div>
+            <div class="pad pad-6" data-index="5" data-active="false">Rim</div>
+            <div class="pad pad-7" data-index="6" data-active="false">Crash</div>
+            <div class="pad pad-8" data-index="7" data-active="false">Shaker</div>
+            <div class="pad pad-1" data-index="8" data-active="false">Kick 2</div>
+            <div class="pad pad-2" data-index="9" data-active="false">Snare 2</div>
+            <div class="pad pad-3" data-index="10" data-active="false">Hi-Hat 2</div>
+            <div class="pad pad-4" data-index="11" data-active="false">Perc</div>
+            <div class="pad pad-5" data-index="12" data-active="false">Low Tom</div>
+            <div class="pad pad-6" data-index="13" data-active="false">Ride</div>
+            <div class="pad pad-7" data-index="14" data-active="false">Tambourine</div>
+            <div class="pad pad-8" data-index="15" data-active="false">Cowbell</div>
+        </div>
+
+        <div class="form-container">
+            <h2>Guarda tu beat</h2>
+            <form id="save-form">
+                <div class="form-group">
+                    <label for="name">Tu Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="beat-name">Nombre del Beat:</label>
+                    <input type="text" id="beat-name" name="beat-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="comments">Comentarios:</label>
+                    <textarea id="comments" name="comments" rows="3"></textarea>
+                </div>
+                <input type="submit" value="Guardar Beat">
+            </form>
+        </div>
+    </div>
+
+    <div id="message" class="message">
+        <!-- Mensajes dinámicos serán mostrados aquí -->
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Acerca de Drum Pads</h3>
+                <p>Una aplicación web interactiva para crear patrones rítmicos de batería. Diseñada para músicos, productores y entusiastas.</p>
+                <p>Crea tus propios patrones de batería con nuestra interfaz sencilla e intuitiva.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Tutorial</a></li>
+                    <li><a href="#">Biblioteca de Beats</a></li>
+                    <li><a href="#">Próximas Funciones</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>¿Tienes sugerencias o necesitas ayuda?</p>
+                <p>Email: hola@drumpads.com</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">📱</a>
+                    <a href="#" class="social-link">📷</a>
+                    <a href="#" class="social-link">🎵</a>
+                    <a href="#" class="social-link">🎬</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            &copy; 2025 Drum Pads. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
